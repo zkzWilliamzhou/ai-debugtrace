@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ai-debugtrace": {
+      "command": "npx",
+      "args": ["-y", "ai-debugtrace"],
+      "env": {}
+    }
+  }
+}
