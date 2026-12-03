@@ -1,5 +1,7 @@
 # AI-DebugTrace - AI-Powered Debugging & Problem-Tracing System
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 AI-powered debugging tool that enables AI Agents to understand and fix complex bugs, supporting cross-language, cross-framework deep debugging.
@@ -16,7 +18,7 @@ AI-powered debugging tool that enables AI Agents to understand and fix complex b
 ## 📦 Installation
 
 ```bash
-npm install -g ai-debugtrace
+npm install -g github:zkzWilliamzhou/ai-debugtrace
 ```
 
 ## 🔧 Usage Examples
